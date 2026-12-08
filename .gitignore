@@ -1,0 +1,87 @@
+# ===== Vivado: file sinh ra khi build (tao lai tu bd/design_1.tcl) =====
+*.cache/
+*.runs/
+*.hw/
+*.sim/
+*.gen/
+*.ip_user_files/
+*.srcs/
+*.xpr
+.Xil/
+vivado*.jou
+vivado*.log
+vivado*.str
+vivado*.backup.*
+webtalk*.jou
+webtalk*.log
+*.debug
+hs_err_pid*.log
+usage_statistics_webtalk.*
+
+# ===== Vitis / Eclipse =====
+.metadata/
+.analytics
+.sdk/
+.vitis/
+.wsdata
+.lock
+*.launch
+*_system/
+*_platform/
+RemoteSystemsTempFiles/
+.settings/
+IDE.log
+logs/
+
+# ===== Build C/C++ (RISC-V va ARM) =====
+*.o
+*.d
+*.a
+*.map
+*.lst
+*.dis
+build/
+Debug/
+Release/
+# Firmware RISC-V sinh ra trong sw/riscv_morse (ban chinh thuc nam o artifacts/)
+sw/riscv_morse/main.elf
+sw/riscv_morse/main.bin
+sw/riscv_morse/main.hex
+sw/riscv_morse/neorv32_exe.*
+sw/riscv_morse/neorv32_raw_exe.*
+sw/riscv_morse/neorv32_application_image.*
+
+# Giu lai cac file chay duoc de may khac khong can build lai
+!artifacts/*.elf
+!artifacts/*.bin
+!artifacts/*.bit
+!artifacts/*.xsa
+!artifacts/*.tcl
+
+# ===== LaTeX (bao cao) =====
+*.aux
+*.toc
+*.lof
+*.lot
+*.out
+*.log
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.bbl
+*.blg
+!artifacts/*.log
+
+# ===== He dieu hanh / editor =====
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.vscode/
+.idea/
+
+# ===== Khac =====
+*.tmp
+*.bak
+*.zip
